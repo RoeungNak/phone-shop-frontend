@@ -1,0 +1,11 @@
+export { default as iphoneX } from "../assets/images/iphon10.jpg";
+export { default as iphone15promax } from "../assets/images/iphon15promax.jpg";
+export { default as iphone16plus } from "../assets/images/iphon16plus.png";
+export { default as honor7a } from "../assets/images/Honor.jpg";
+export { default as hotwav } from "../assets/images/HOTWAV.jpg";
+export { default as noteN1 } from "../assets/images/NoteN1.jpg";
+export { default as s24Ultra } from "../assets/images/S24Ultra.jpg";
+export { default as s24UltraClone } from "../assets/images/S24UltraClone.jpg";
+export { default as samsungOriginal } from "../assets/images/samsungultra21.jpg";
+export { default as ulewaySenior } from "../assets/images/Uleway.jpg";
+export { default as ultraFashion } from "../assets/images/UltraFashion.jpg";
